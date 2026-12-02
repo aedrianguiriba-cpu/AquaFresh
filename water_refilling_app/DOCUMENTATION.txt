@@ -1,0 +1,208 @@
+================================================================================
+AQUAFRESH - WATER REFILLING SYSTEM APP
+A simple guide to what this app is and how it works
+================================================================================
+
+================================================================================
+WHAT IS THIS APP?
+================================================================================
+
+AquaFresh is a mobile/desktop app for running a water refilling station -
+the kind of business that delivers refillable water containers (bottles,
+round dispensers, slim gallons) to customers on a regular schedule.
+
+Think of it as an all-in-one tool that replaces notebooks, spreadsheets,
+and paper logs for:
+
+  - Keeping track of customers and where they live
+  - Planning delivery routes and schedules
+  - Recording orders, deliveries, and payments
+  - Tracking water-bottle supplies (seals, filters) so you don't run out
+  - Keeping the books (sales, expenses, profit)
+  - Paying riders and cleaners
+  - Logging a history of everything that happens in the business
+
+IMPORTANT: This app works completely OFFLINE. There is no internet
+connection, no cloud, no syncing between phones. All the information is
+stored only on the one device it's installed on - like a very smart
+notebook that lives inside your phone or computer.
+
+================================================================================
+WHO USES IT?
+================================================================================
+
+There are two kinds of people who use this app:
+
+  1. THE OWNER / ADMIN
+     The person running the business. They can see everything: all
+     customers, all orders, all money coming in and going out, and they
+     manage the riders, routes, and prices.
+
+  2. THE RIDER (delivery person)
+     The person driving around delivering water. They log into their own
+     simpler view that just shows: "here's my route today, here's what I
+     need to deliver, here's what's been paid or still needs collecting."
+
+Logging in uses a simple username and password, just like most apps.
+The very first time the app is set up, you can log in with:
+
+      Username: admin
+      Password: admin1234
+
+(It's recommended to change this once real use begins, since it's a
+default, publicly known password.)
+
+There's also a "Stay logged in" option so you don't have to type your
+password in every single time.
+
+================================================================================
+WHAT CAN THE OWNER/ADMIN DO?
+================================================================================
+
+When the admin opens the app, they see a simple bottom menu with a few
+main sections, plus a "More" button for everything else.
+
+  DASHBOARD
+    A quick-glance homepage. Shows how much money was made, how much was
+    spent, how many orders happened today, which orders are still
+    waiting, and warnings if supplies are running low or a customer
+    hasn't paid yet. A chart shows the last 7 days of activity.
+
+  ORDERS
+    A list of all orders - pending ones, ones being delivered, and ones
+    already delivered. The admin can also manually add a new order here
+    (for example, a walk-in customer who didn't order through the normal
+    route).
+
+  CUSTOMERS
+    The full customer list - names, addresses, what kind of containers
+    they use, and which delivery route they belong to. New customers can
+    be added here, and the app automatically marks them as "new" for
+    their first week.
+
+  ROUTES
+    Delivery routes group customers together by area and assign which
+    days of the week they get water delivered or picked up, and which
+    rider handles that route.
+
+  SCHEDULE
+    A weekly calendar view showing which customers are due for a
+    pickup or delivery on which day, organized by route.
+
+  INVENTORY
+    Tracks supplies like safety seals and filters. Shows what's in
+    stock, warns when something is running low, and lets the admin log
+    a restock (which also records it as a business expense).
+
+  BILLING
+    Shows which customers still owe money and lets the admin mark
+    payments as received, grouped nicely by week.
+
+  SALES
+    A monthly/yearly view of all the money the business made and spent,
+    broken down by day, by container type, by top customers, and by
+    expense type (gas, electricity, wages, etc).
+
+  SETTINGS
+    Where the admin sets prices - how much a refill costs per container
+    type, how much a brand-new container costs, minimum order amounts,
+    and how much each rider gets paid.
+
+  USERS & EMPLOYEES
+    Manage the people who work in the business: create rider accounts,
+    add cleaners, and pay out their wages (with a running history of
+    every payment made).
+
+  ACTIVITY LOG
+    A running history of everything that has happened in the app - who
+    added what order, who paid, who got remitted, etc. Useful for
+    checking "what happened last Tuesday?"
+
+================================================================================
+WHAT CAN A RIDER DO?
+================================================================================
+
+When a rider logs in, they get a much simpler, mobile-friendly view
+focused on their actual delivery day:
+
+  DASHBOARD
+    Shows how many deliveries are pending, in progress, and done today,
+    plus how much money they've collected so far and how much is still
+    owed.
+
+  SCHEDULE
+    Their weekly route - which customers to visit on which days.
+
+  PENDING / PICKED UP / DELIVERED (tabs)
+    Simple lists of orders at each stage. A rider taps "Mark Picked Up"
+    when they grab the water from the station, and "Deliver" when they
+    hand it to the customer - at which point they can confirm exactly
+    how much was delivered and whether it was paid for on the spot.
+
+================================================================================
+WHAT INFORMATION DOES THE APP STORE?
+================================================================================
+
+In plain terms, the app remembers:
+
+  - Every customer and their address, route, and container types
+  - Every delivery route and which days it runs
+  - Every rider and cleaner, their pay rate, and payment history
+  - Every order - pending, in progress, or completed - and whether it
+    was paid
+  - Supply levels (seals, filters) and restock history
+  - All business expenses (gas, electricity, maintenance, wages, etc.)
+  - Current prices for each container type
+  - Login accounts for the admin and riders
+  - A full activity history/audit trail of actions taken in the app
+
+All of this is saved locally in a small database file on the device -
+nothing is sent anywhere else.
+
+================================================================================
+THINGS TO KEEP IN MIND
+================================================================================
+
+  - NO INTERNET / NO CLOUD BACKUP
+    Everything lives on one device only. If that phone/computer is lost,
+    damaged, or reset without a backup, the data is gone. It's a good
+    idea to back up the database file regularly.
+
+  - NO SYNCING BETWEEN DEVICES
+    An admin's phone and a rider's phone do NOT automatically share
+    information with each other in real time - each device only knows
+    what's been entered on it.
+
+  - PASSWORDS AREN'T STRONGLY PROTECTED
+    Passwords are stored in a simple, unencrypted way. This is fine for
+    a small, trusted team but isn't bank-grade security - don't reuse an
+    important password here.
+
+  - A "CUSTOMER SELF-ORDERING" FEATURE EXISTS BUT ISN'T TURNED ON
+    Some of the code for letting customers place their own orders exists
+    behind the scenes, but it's not actually accessible in the app yet.
+    It's unfinished, not a bug.
+
+  - WORKS ON: Android phones, iPhones, and Windows computers.
+    Not yet available for Mac or Linux computers, or as a website.
+
+================================================================================
+GETTING STARTED (FOR DEVELOPERS SETTING IT UP)
+================================================================================
+
+  1. Install Flutter (the toolkit this app is built with).
+  2. Open a terminal in the project folder and run:
+         flutter pub get
+         flutter run
+  3. To build an installable version:
+         flutter build apk       (for Android phones)
+         flutter build ios       (for iPhones, needs a Mac)
+         flutter build windows   (for Windows computers)
+
+Default login to test with:
+      Username: admin
+      Password: admin1234
+
+================================================================================
+END OF DOCUMENT
+================================================================================

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(flutter --version 2>&1)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\guiri\\\\OneDrive\\\\Desktop\\\\web templates\\\\Water_Refilling_System\\\\water_refilling_app\\\\assets\\\\images\")",
+      "PowerShell(cd \"c:\\\\Users\\\\guiri\\\\OneDrive\\\\Desktop\\\\web templates\\\\Water_Refilling_System\\\\water_refilling_app\"; flutter analyze 2>&1 | Where-Object { $_ -match \"error\" })",
+      "PowerShell(cd \"c:\\\\Users\\\\guiri\\\\OneDrive\\\\Desktop\\\\web templates\\\\Water_Refilling_System\\\\water_refilling_app\"; flutter analyze > \"$env:TEMP\\\\analyze_out.txt\" 2>&1; Get-Content \"$env:TEMP\\\\analyze_out.txt\" | Where-Object { $_ -match \"error\" })",
+      "PowerShell(cd \"c:\\\\Users\\\\guiri\\\\OneDrive\\\\Desktop\\\\web templates\\\\Water_Refilling_System\\\\water_refilling_app\"; flutter analyze 2>&1 | Out-String | Select-String \"error\" -AllMatches | ForEach-Object { $_.Matches } | Select-Object -ExpandProperty Value)",
+      "PowerShell(cd \"c:\\\\Users\\\\guiri\\\\OneDrive\\\\Desktop\\\\web templates\\\\Water_Refilling_System\\\\water_refilling_app\"; flutter analyze 2>&1 | Where-Object { $_ -match \"^\\\\s+error\" })",
+      "PowerShell(cd \"c:\\\\Users\\\\guiri\\\\OneDrive\\\\Desktop\\\\web templates\\\\Water_Refilling_System\\\\water_refilling_app\"; $lines = flutter analyze 2>&1; $lines | Where-Object { $_ -notmatch \"info|warning|deprecated|withOpacity|groupValue|onChanged\" } | Select-Object -Last 10)",
+      "Bash(dart analyze *)"
+    ]
+  }
+}
